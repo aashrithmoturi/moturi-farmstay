@@ -42,7 +42,7 @@ export default function Page() {
         </h2>
         <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg mb-8">
           <li>Just <strong>6 km from Raja Rajeshwara Temple</strong> — quick and easy access</li>
-          <li>Spacious <strong>1BHK accommodation</strong> for up to 10 adults</li>
+          <li>Spacious <strong>two attached rooms accommodation</strong> for up to 10 adults</li>
           <li>Peaceful <strong>farmhouse environment</strong> to relax after temple darshan</li>
           <li>Ideal for <strong>Bonalu celebrations</strong> — music facility available</li>
           <li>Also near <strong>Nampally Narasimha Swamy Temple</strong> (6 km) and <strong>Agraharam Temple</strong> (5 km)</li>

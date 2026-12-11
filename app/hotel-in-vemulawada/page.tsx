@@ -25,14 +25,14 @@ export default function Page() {
         </h1>
 
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Moturi Farmstay is one of the <strong>best hotels in Vemulawada</strong>, offering a unique blend of comfort, nature, and affordability. Located on Marupaka Road near Reddy Bhavan, our <strong>hotel in Vemulawada</strong> is the perfect choice for families, temple visitors, and groups looking for a peaceful stay in the <strong>Rajanna Sircilla</strong> district.
+          Moturi Farmstay is one of the <strong>best hotels in Vemulawada</strong>, offering a unique blend of comfort, nature, and affordability. Located at Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302 (CRXP+26 Vemulawada, Telangana), our <strong>hotel in Vemulawada</strong> is the perfect choice for families, temple visitors, and groups looking for a peaceful stay in the <strong>Rajanna Sircilla</strong> district.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
           Why Choose Our Hotel in Vemulawada?
         </h2>
         <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg mb-8">
-          <li><strong>Affordable hotel rooms</strong> with spacious 1BHK farmstay layout</li>
+          <li><strong>Affordable hotel rooms</strong> with spacious two attached rooms layout</li>
           <li>Accommodates up to <strong>10 adults</strong> comfortably</li>
           <li>Just <strong>6 km from Sri Raja Rajeshwara Swamy Temple</strong></li>
           <li>Surrounded by greenery, cattle farm, and open spaces</li>
@@ -44,7 +44,7 @@ export default function Page() {
           Hotel Amenities & Facilities
         </h2>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-4">
-          Our <strong>hotel in Vemulawada</strong> goes beyond what a typical town hotel offers. The property features a fully furnished 1BHK unit with a well-equipped kitchen where guests can prepare their own meals. The spacious living room comfortably fits large groups, and the clean washroom facilities ensure a hygienic stay throughout.
+          Our <strong>hotel in Vemulawada</strong> goes beyond what a typical town hotel offers. The property features two attached rooms, a spacious living area, and a clean washroom to ensure a comfortable and hygienic stay throughout.
         </p>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
           Unlike most <strong>hotels in Vemulawada</strong> that are cramped and noisy, Moturi Farmstay is set on open farmland with fresh air and natural surroundings. Guests enjoy free parking, a music and speaker facility for celebrations, and the freedom to explore the cattle farm and grasslands at their leisure.
@@ -61,7 +61,7 @@ export default function Page() {
           How to Reach Our Hotel
         </h2>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Moturi Farmstay is located on Marupaka Road, Near Reddy Bhavan, Vemulawada. The property is well-connected by road from all major cities. From <strong>Hyderabad</strong>, it is approximately 180 km (3.5 hours by car). From <strong>Karimnagar</strong>, it is about 50 km, and from <strong>Sircilla town</strong>, just 15 km. Regular bus services and shared autos are available from Vemulawada bus stand to our location.
+          Moturi Farmstay is located at Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302. Map code: CRXP+26 Vemulawada, Telangana. The property is well-connected by road from all major cities. From <strong>Hyderabad</strong>, it is approximately 180 km (3.5 hours by car). From <strong>Karimnagar</strong>, it is about 50 km, and from <strong>Sircilla town</strong>, just 15 km. Regular bus services and shared autos are available from Vemulawada bus stand to our location.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
@@ -81,7 +81,7 @@ export default function Page() {
           </div>
           <div className="bg-amber-50 p-5 rounded-xl border border-amber-100">
             <h3 className="font-bold text-teal-800 mb-2">👨‍👩‍👧‍👦 Family Gatherings</h3>
-            <p className="text-stone-600 text-sm">Large families and groups looking for a spacious stay with kitchen facilities and open spaces for children.</p>
+            <p className="text-stone-600 text-sm">Large families and groups looking for a spacious stay with open spaces and room for children.</p>
           </div>
           <div className="bg-amber-50 p-5 rounded-xl border border-amber-100">
             <h3 className="font-bold text-teal-800 mb-2">🎉 Celebrations</h3>

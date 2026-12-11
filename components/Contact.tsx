@@ -40,12 +40,15 @@ export default function Contact() {
               </p>
 
               <p>
-                <FaMapMarkerAlt className="mr-2 inline align-[-0.125em]" />Marupaka Road, Near Reddy Bhavan,
-                Vemulawada, Telangana
+                <FaMapMarkerAlt className="mr-2 inline align-[-0.125em]" />Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302
               </p>
 
               <p>
-                <FaHome className="mr-2 inline align-[-0.125em]" />1BHK Farmstay
+                <FaMapMarkerAlt className="mr-2 inline align-[-0.125em]" />CRXP+26 Vemulawada, Telangana
+              </p>
+
+              <p>
+                <FaHome className="mr-2 inline align-[-0.125em]" />Two Attached Rooms
               </p>
 
               <p>

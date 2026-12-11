@@ -31,7 +31,7 @@ export default function Page() {
         <div className="bg-amber-50 p-6 sm:p-8 rounded-xl border border-amber-100 mb-8">
           <h2 className="text-2xl font-bold text-teal-800 mb-4">What You Get</h2>
           <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg">
-            <li><strong>1BHK Farmstay</strong> — Bedroom, Living Room, Kitchen, Washroom</li>
+            <li><strong>Two Attached Rooms</strong> — Bedroom, Living Room, Washroom</li>
             <li>Capacity: up to <strong>10 adults</strong></li>
             <li><strong>Nature surroundings</strong> — greenery, cattle farm, open fields</li>
             <li>Just <strong>6 km from Raja Rajeshwara Temple</strong></li>

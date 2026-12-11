@@ -1,7 +1,7 @@
 import { Reveal, Stagger, RevealItem } from "./motion/Reveal";
 
 const features = [
-  { icon: "🏡", label: "1BHK Farmstay" },
+  { icon: "🏡", label: "Two Attached Rooms" },
   { icon: "👨‍👩‍👧‍👦", label: "Accommodates 10 Adults" },
   { icon: "👪", label: "Family Friendly" },
   { icon: "🎊", label: "Bonalu Celebrations" },

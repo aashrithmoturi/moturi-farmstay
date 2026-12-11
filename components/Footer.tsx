@@ -8,7 +8,7 @@ export default function Footer() {
           <div>
             <h3 className="mb-3 text-lg font-bold text-white">🌿 Moturi Farmstay</h3>
             <p className="text-sm leading-6 text-teal-300">
-              A peaceful 1BHK farm stay in Vemulawada, near Sri Raja Rajeshwara
+              A peaceful two attached rooms farm stay in Vemulawada, near Sri Raja Rajeshwara
               Swamy Temple — ideal for families, pilgrims & weekend getaways.
             </p>
           </div>
@@ -32,7 +32,8 @@ export default function Footer() {
               <li><a href="tel:+918074305036" className="transition hover:text-white"><FaPhone className="mr-2 inline align-[-0.125em]" />080743 05036 / 8074305036</a></li>
               <li><a href="tel:+919113031401" className="transition hover:text-white"><FaPhone className="mr-2 inline align-[-0.125em]" />091130 31401 / 9113031401</a></li>
               <li><a href="https://wa.me/919505834657" target="_blank" rel="noopener noreferrer" className="transition hover:text-white"><FaWhatsapp className="mr-2 inline align-[-0.125em]" />WhatsApp</a></li>
-              <li>📍 Marupaka Road, Vemulawada, Telangana</li>
+              <li>📍 Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302</li>
+              <li>🗺️ CRXP+26 Vemulawada, Telangana</li>
             </ul>
           </div>
         </div>

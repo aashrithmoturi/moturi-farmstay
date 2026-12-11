@@ -8,8 +8,10 @@ export default function GoogleMap() {
           </h2>
 
           <p className="text-base sm:text-lg text-gray-600">
-            Marupaka Road, Near Reddy Bhavan,
-            Vemulawada, Telangana
+            Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302
+          </p>
+          <p className="mt-2 text-base font-semibold text-teal-700">
+            CRXP+26 Vemulawada, Telangana
           </p>
 
           <p className="mt-2 sm:mt-3 text-gray-600 text-sm sm:text-base">

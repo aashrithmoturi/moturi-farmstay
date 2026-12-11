@@ -45,7 +45,7 @@ export default function Page() {
         </h2>
         <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg mb-8">
           <li>Just <strong>6 km from Raja Rajeshwara Temple</strong> — quick and easy access</li>
-          <li>Spacious <strong>1BHK accommodation</strong> for up to 10 adults</li>
+          <li>Spacious <strong>two attached rooms accommodation</strong> for up to 10 adults</li>
           <li>Peaceful <strong>farmhouse environment</strong> to relax after temple darshan</li>
           <li>Ideal for <strong>Bonalu celebrations</strong> — music facility available</li>
           <li>Also near <strong>Nampally Narasimha Swamy Temple</strong> (6 km) and <strong>Agraharam Temple</strong> (5 km)</li>
@@ -56,7 +56,7 @@ export default function Page() {
           Plan Your Temple Visit
         </h2>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-4">
-          When you <strong>stay near Raja Rajeshwara Temple</strong> at Moturi Farmstay, you can plan your darshan at your own pace. The temple opens early in the morning, so guests can visit during the peaceful morning hours when crowds are smaller. After darshan, return to the farmstay and enjoy breakfast prepared in your own kitchen.
+          When you <strong>stay near Raja Rajeshwara Temple</strong> at Moturi Farmstay, you can plan your darshan at your own pace. The temple opens early in the morning, so guests can visit during the peaceful morning hours when crowds are smaller. After darshan, return to the farmstay and relax in a comfortable living area.
         </p>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
           For <strong>Bonalu celebrations</strong>, we recommend booking well in advance as demand is very high during this period. Our farmstay provides the space and comfort that families need during multi-day festival visits — cook your own meals, rest between temple visits, and celebrate together in the open farmland with our music facility.

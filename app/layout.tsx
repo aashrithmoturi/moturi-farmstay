@@ -119,10 +119,12 @@ const jsonLd = {
   telephone: ["+919505834657", "+919440134657", "+918074305036", "+919113031401"],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Marupaka Road, Near Reddy Bhavan",
+    streetAddress: "Marupaka Rd, near reddy bhavan",
     addressLocality: "Vemulawada",
     addressRegion: "Telangana",
+    postalCode: "505302",
     addressCountry: "IN",
+    plusCode: "CRXP+26 Vemulawada, Telangana",
   },
   geo: {
     "@type": "GeoCoordinates",
@@ -130,12 +132,13 @@ const jsonLd = {
     longitude: 78.832992,
   },
   amenityFeature: [
-    { "@type": "LocationFeatureSpecification", name: "1BHK Farmstay" },
+    { "@type": "LocationFeatureSpecification", name: "Farmstay" },
     { "@type": "LocationFeatureSpecification", name: "Accommodates 10 Adults" },
     { "@type": "LocationFeatureSpecification", name: "Family Friendly" },
     { "@type": "LocationFeatureSpecification", name: "Cattle Farm" },
     { "@type": "LocationFeatureSpecification", name: "Nature Experience" },
     { "@type": "LocationFeatureSpecification", name: "Photoshoot Location" },
+    { "@type": "LocationFeatureSpecification", name: "Two Attached Rooms" },
   ],
   priceRange: "$$",
   sameAs: [

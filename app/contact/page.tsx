@@ -36,8 +36,9 @@ export default function Page() {
               <p><FaPhone className="mr-2 inline align-[-0.125em]" /><strong><a href="tel:+919440134657" className="text-teal-700 hover:underline">094401 34657 / 9440134657</a></strong></p>
               <p><FaPhone className="mr-2 inline align-[-0.125em]" /><strong><a href="tel:+918074305036" className="text-teal-700 hover:underline">080743 05036 / 8074305036</a></strong></p>
               <p><FaPhone className="mr-2 inline align-[-0.125em]" /><strong><a href="tel:+919113031401" className="text-teal-700 hover:underline">091130 31401 / 9113031401</a></strong></p>
-              <p>📍 Marupaka Road, Near Reddy Bhavan, Vemulawada, Telangana</p>
-              <p>🏡 1BHK Farmstay — Accommodates up to 10 Adults</p>
+              <p>📍 Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302</p>
+              <p>🗺️ CRXP+26 Vemulawada, Telangana</p>
+              <p>🏡 Two Attached Rooms — Accommodates up to 10 Adults</p>
             </div>
           </div>
 

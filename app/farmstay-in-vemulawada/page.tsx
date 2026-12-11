@@ -26,7 +26,7 @@ export default function Page() {
         </h1>
 
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Moturi Farmstay is the best <strong>farmstay in Vemulawada</strong>, offering a one-of-a-kind <strong>farmhouse experience</strong> surrounded by greenery, cattle, and open fields. Located on Marupaka Road near Reddy Bhavan, our <strong>farmhouse in Vemulawada</strong> is the ideal escape from city life while being close to the sacred <strong>Raja Rajeshwara Temple</strong>.
+          Moturi Farmstay is the best <strong>farmstay in Vemulawada</strong>, offering a one-of-a-kind <strong>farmhouse experience</strong> surrounded by greenery, cattle, and open fields. Located at Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302 (CRXP+26 Vemulawada, Telangana), our <strong>farmhouse in Vemulawada</strong> is the ideal escape from city life while being close to the sacred <strong>Raja Rajeshwara Temple</strong>.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
@@ -36,8 +36,8 @@ export default function Page() {
           <li><strong>Authentic farmhouse living</strong> — wake up to nature, fresh air, and cattle sounds</li>
           <li>Explore our <strong>cattle farm</strong> with cows, calves, and farm animals</li>
           <li>Open grasslands perfect for <strong>photoshoots</strong> and outdoor activities</li>
-          <li>Spacious <strong>1BHK farmstay</strong> accommodating up to 10 adults</li>
-          <li><strong>Family-friendly farmhouse</strong> with kitchen, living room, and washroom</li>
+          <li>Spacious <strong>two attached rooms</strong> accommodating up to 10 adults</li>
+          <li><strong>Family-friendly farmhouse</strong> with living room and washroom</li>
           <li>Music and speaker facility for <strong>celebrations and get-togethers</strong></li>
         </ul>
 

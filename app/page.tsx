@@ -35,8 +35,8 @@ export default function Home() {
               <p className="text-stone-600 text-sm">Affordable hotel accommodation near Raja Rajeshwara Temple with nature views and family-friendly rooms.</p>
             </a>
             <a href="/rooms-in-vemulawada" className="bg-white p-6 rounded-xl border border-amber-100 hover:shadow-lg hover:scale-[1.02] transition-all duration-300">
-              <h3 className="text-lg font-bold text-teal-800 mb-2">🛏️ Spacious 1BHK Rooms</h3>
-              <p className="text-stone-600 text-sm">Full 1BHK with bedroom, kitchen, living room, and washroom — fits up to 10 adults comfortably.</p>
+              <h3 className="text-lg font-bold text-teal-800 mb-2">🛏️ Spacious Two Attached Rooms</h3>
+              <p className="text-stone-600 text-sm">Two attached rooms with a bedroom, living room, and washroom — fits up to 10 adults comfortably.</p>
             </a>
             <a href="/farmstay-in-vemulawada" className="bg-white p-6 rounded-xl border border-amber-100 hover:shadow-lg hover:scale-[1.02] transition-all duration-300">
               <h3 className="text-lg font-bold text-teal-800 mb-2">🌿 Farmhouse Experience</h3>

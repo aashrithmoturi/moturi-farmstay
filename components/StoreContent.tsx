@@ -197,7 +197,10 @@ export default function StoreContent() {
                 </a>
               </div>
               <p className="mt-6 text-sm text-stone-500">
-                📍 Vemulawada, Rajanna Sircilla District, Telangana
+                📍 Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302
+              </p>
+              <p className="mt-2 text-sm text-stone-500">
+                🗺️ CRXP+26 Vemulawada, Telangana
               </p>
             </div>
           </Reveal>

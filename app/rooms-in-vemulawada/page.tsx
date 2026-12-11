@@ -6,7 +6,7 @@ import { FaPhoneAlt as FaPhone, FaWhatsapp } from "react-icons/fa";
 export const metadata: Metadata = {
   title: "Rooms in Vemulawada | Affordable Hotel Rooms – Moturi Farmstay",
   description:
-    "Looking for affordable rooms in Vemulawada? Moturi Farmstay offers spacious 1BHK rooms near Raja Rajeshwara Temple. Best rooms in Vemulawada and Sircilla for families, temple visitors & groups.",
+    "Looking for affordable rooms in Vemulawada? Moturi Farmstay offers spacious two attached rooms near Raja Rajeshwara Temple. Best rooms in Vemulawada and Sircilla for families, temple visitors & groups.",
   keywords: [
     "rooms in vemulawada", "hotel rooms vemulawada", "best rooms vemulawada",
     "affordable rooms vemulawada", "rooms near temple vemulawada",
@@ -26,14 +26,14 @@ export default function Page() {
         </h1>
 
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Looking for the best <strong>rooms in Vemulawada</strong>? Moturi Farmstay offers a spacious 1BHK farmstay with comfortable <strong>rooms near Raja Rajeshwara Temple</strong>. Our property is ideal for families, devotees, and groups visiting <strong>Vemulawada</strong> in the <strong>Rajanna Sircilla</strong> district of Telangana.
+          Looking for the best <strong>rooms in Vemulawada</strong>? Moturi Farmstay offers two attached rooms with comfortable <strong>rooms near Raja Rajeshwara Temple</strong>. Our property is ideal for families, devotees, and groups visiting <strong>Vemulawada</strong> in the <strong>Rajanna Sircilla</strong> district of Telangana.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
           What Our Rooms Offer
         </h2>
         <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg mb-8">
-          <li><strong>Spacious 1BHK layout</strong> — bedroom, living room, kitchen, and washroom</li>
+          <li><strong>Spacious two attached rooms</strong> — bedroom, living room, and washroom</li>
           <li>Comfortable stay for up to <strong>10 adults</strong></li>
           <li>Clean, well-maintained <strong>rooms with natural surroundings</strong></li>
           <li>Open farmland, greenery, and <strong>cattle farm</strong> views</li>
@@ -48,7 +48,7 @@ export default function Page() {
           Our <strong>rooms in Vemulawada</strong> are designed for comfort and convenience. The bedroom features comfortable bedding with clean linens, suitable for families and couples. The attached living room provides additional seating and sleeping space, making it perfect for large groups travelling together.
         </p>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          The fully functional kitchen allows guests to prepare their own meals — especially useful for families with children or visitors who prefer home-cooked food during their temple visit. The washroom is clean and well-maintained with running water supply. Every room at our <strong>hotel in Vemulawada</strong> is designed with guests&apos; comfort as the top priority.
+          The washroom is clean and well-maintained with running water supply. Every room at our <strong>hotel in Vemulawada</strong> is designed with guests&apos; comfort as the top priority.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
@@ -65,10 +65,6 @@ export default function Page() {
           <div className="bg-amber-50 p-5 rounded-xl border border-amber-100">
             <h3 className="font-bold text-teal-800 mb-2">🌿 Nature Views</h3>
             <p className="text-stone-600 text-sm">Wake up to green grasslands and cattle grazing instead of concrete walls and traffic noise.</p>
-          </div>
-          <div className="bg-amber-50 p-5 rounded-xl border border-amber-100">
-            <h3 className="font-bold text-teal-800 mb-2">🍳 Kitchen Access</h3>
-            <p className="text-stone-600 text-sm">Full kitchen facilities so you can cook your own meals — perfect for families with dietary preferences.</p>
           </div>
           <div className="bg-amber-50 p-5 rounded-xl border border-amber-100">
             <h3 className="font-bold text-teal-800 mb-2">👥 Group Friendly</h3>
@@ -93,15 +89,15 @@ export default function Page() {
         <div className="space-y-4 mb-8">
           <div className="bg-stone-50 p-5 rounded-xl">
             <h3 className="font-bold text-teal-800 mb-2">How many people can stay in one room?</h3>
-            <p className="text-stone-600">Our 1BHK farmstay comfortably accommodates up to 10 adults with bedroom and living room space.</p>
+            <p className="text-stone-600">Our two attached rooms comfortably accommodate up to 10 adults with bedroom and living room space.</p>
           </div>
           <div className="bg-stone-50 p-5 rounded-xl">
             <h3 className="font-bold text-teal-800 mb-2">Are bedsheets and pillows provided?</h3>
             <p className="text-stone-600">Yes, clean bedsheets, pillows, and basic amenities are provided for all guests.</p>
           </div>
           <div className="bg-stone-50 p-5 rounded-xl">
-            <h3 className="font-bold text-teal-800 mb-2">Can we cook our own food?</h3>
-            <p className="text-stone-600">Yes, the room includes a fully functional kitchen with gas stove and basic utensils. You can prepare your own meals.</p>
+            <h3 className="font-bold text-teal-800 mb-2">Is outside food allowed?</h3>
+            <p className="text-stone-600">Yes, guests can bring and enjoy outside or home-cooked meals during their stay.</p>
           </div>
         </div>
 

@@ -9,7 +9,7 @@ export default function Gallery() {
     { src: "/images/Bedroom-Hotel-2.png", alt: "Farmstay Bedroom 2" },
     { src: "/images/Living-Room-Hotel.jpg", alt: "Living Room" },
     { src: "/images/Living-room-hotel-2.png", alt: "Living Room 2" },
-    { src: "/images/Kitchen-Hotel.jpg", alt: "Kitchen" },
+    { src: "/images/Kitchen-Hotel.jpg", alt: "Hotel" },
     { src: "/images/Washroom-Hotel.jpg", alt: "Washroom" },
     { src: "/images/Grass-Hotel.jpg", alt: "Green Grass Area" },
     { src: "/images/Grass-Land-Hotel.jpg", alt: "Farmstay Grassland" },

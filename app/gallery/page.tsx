@@ -20,7 +20,7 @@ const images = [
   { src: "/images/Bedroom-Hotel-2.png", alt: "Farmstay Bedroom Vemulawada" },
   { src: "/images/Living-Room-Hotel.jpg", alt: "Living Room - Hotel in Vemulawada" },
   { src: "/images/Living-room-hotel-2.png", alt: "Living Room - Farmstay Vemulawada" },
-  { src: "/images/Kitchen-Hotel.jpg", alt: "Kitchen - Lodge in Vemulawada" },
+  { src: "/images/Kitchen-Hotel.jpg", alt: "Lodge in Vemulawada" },
   { src: "/images/Washroom-Hotel.jpg", alt: "Washroom - Rooms in Vemulawada" },
   { src: "/images/Grass-Hotel.jpg", alt: "Farmstay Greenery Vemulawada" },
   { src: "/images/Grass-Land-Hotel.jpg", alt: "Grassland - Farmhouse Vemulawada" },

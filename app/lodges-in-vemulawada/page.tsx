@@ -26,14 +26,14 @@ export default function Page() {
         </h1>
 
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Searching for a <strong>lodge in Vemulawada</strong>? Moturi Farmstay offers the best alternative to traditional <strong>lodges in Vemulawada</strong> with a spacious farmhouse stay that gives you more space, comfort, and nature than any regular lodge. Located on Marupaka Road near Reddy Bhavan in the <strong>Rajanna Sircilla</strong> district.
+          Searching for a <strong>lodge in Vemulawada</strong>? Moturi Farmstay offers the best alternative to traditional <strong>lodges in Vemulawada</strong> with a spacious farmhouse stay that gives you more space, comfort, and nature than any regular lodge. Located at Marupaka Rd, near reddy bhavan, Vemulawada, Telangana 505302 (CRXP+26 Vemulawada, Telangana).
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
           Better Than a Regular Lodge
         </h2>
         <ul className="list-disc pl-6 space-y-3 text-stone-700 text-base sm:text-lg mb-8">
-          <li><strong>More space</strong> than a typical lodge — full 1BHK with bedroom, living room, kitchen</li>
+          <li><strong>More space</strong> than a typical lodge — two attached rooms with bedroom, living room, and washroom</li>
           <li>Accommodates <strong>10 adults</strong> — perfect for groups and families</li>
           <li>Surrounded by <strong>nature, greenery, and cattle farm</strong> instead of city noise</li>
           <li><strong>Affordable pricing</strong> — better value than most lodges in Vemulawada</li>
@@ -45,10 +45,10 @@ export default function Page() {
           Lodge vs Farmstay: Why Guests Prefer Us
         </h2>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-4">
-          Traditional <strong>lodges in Vemulawada</strong> typically offer small, basic rooms in the busy town centre. While they serve the purpose of overnight stays, they lack the space and environment that families and groups need. At Moturi Farmstay, you get an entire 1BHK property to yourselves — no sharing walls with strangers, no noisy corridors, and no cramped rooms.
+          Traditional <strong>lodges in Vemulawada</strong> typically offer small, basic rooms in the busy town centre. While they serve the purpose of overnight stays, they lack the space and environment that families and groups need. At Moturi Farmstay, you get two attached rooms to yourselves — no sharing walls with strangers, no noisy corridors, and no cramped rooms.
         </p>
         <p className="text-base sm:text-lg leading-8 text-stone-700 mb-6">
-          Our guests often tell us they booked looking for a <strong>lodge in Vemulawada</strong> but found something far better. The combination of private space, kitchen facilities, natural surroundings, and affordable pricing makes our farmstay the preferred <strong>accommodation in Vemulawada</strong> for repeat visitors.
+          Our guests often tell us they booked looking for a <strong>lodge in Vemulawada</strong> but found something far better. The combination of private space, natural surroundings, and affordable pricing makes our farmstay the preferred <strong>accommodation in Vemulawada</strong> for repeat visitors.
         </p>
 
         <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-teal-700">
@@ -67,7 +67,7 @@ export default function Page() {
               <tr className="bg-stone-50">
                 <td className="p-3 font-medium">Room Size</td>
                 <td className="p-3">Single room</td>
-                <td className="p-3 text-teal-700 font-medium">Full 1BHK</td>
+                <td className="p-3 text-teal-700 font-medium">Two Attached Rooms</td>
               </tr>
               <tr>
                 <td className="p-3 font-medium">Capacity</td>
@@ -75,9 +75,9 @@ export default function Page() {
                 <td className="p-3 text-teal-700 font-medium">Up to 10 adults</td>
               </tr>
               <tr className="bg-stone-50">
-                <td className="p-3 font-medium">Kitchen</td>
-                <td className="p-3">Not available</td>
-                <td className="p-3 text-teal-700 font-medium">Full kitchen</td>
+                <td className="p-3 font-medium">Washroom</td>
+                <td className="p-3">Shared or basic</td>
+                <td className="p-3 text-teal-700 font-medium">Clean private washroom</td>
               </tr>
               <tr>
                 <td className="p-3 font-medium">Surroundings</td>
@@ -118,11 +118,11 @@ export default function Page() {
         <div className="space-y-4 mb-8">
           <div className="bg-stone-50 p-5 rounded-xl">
             <h3 className="font-bold text-teal-800 mb-2">Is this cheaper than a lodge in town?</h3>
-            <p className="text-stone-600">Yes, when you consider the space you get (full 1BHK for up to 10 people), our farmstay is significantly better value than booking multiple lodge rooms.</p>
+            <p className="text-stone-600">Yes, when you consider the space you get (two attached rooms for up to 10 people), our farmstay is significantly better value than booking multiple lodge rooms.</p>
           </div>
           <div className="bg-stone-50 p-5 rounded-xl">
             <h3 className="font-bold text-teal-800 mb-2">Can we get food nearby?</h3>
-            <p className="text-stone-600">Restaurants and dhabas are available in Vemulawada town (6 km). You can also cook in our kitchen. Many guests bring groceries and prepare their own meals.</p>
+            <p className="text-stone-600">Restaurants and dhabas are available in Vemulawada town (6 km). Guests can also bring home-cooked food or purchase meals nearby.</p>
           </div>
           <div className="bg-stone-50 p-5 rounded-xl">
             <h3 className="font-bold text-teal-800 mb-2">Is it suitable for elderly visitors?</h3>
